@@ -22,7 +22,7 @@
   - [UserId](#P-XduUIA-XduApp-UserId 'XduUIA.XduApp.UserId')
   - [Uuid](#P-XduUIA-XduApp-Uuid 'XduUIA.XduApp.Uuid')
   - [BuildQuery(param,specificSchool,acceptSecure)](#M-XduUIA-XduApp-BuildQuery-Newtonsoft-Json-Linq-JObject,System-Boolean,System-Boolean- 'XduUIA.XduApp.BuildQuery(Newtonsoft.Json.Linq.JObject,System.Boolean,System.Boolean)')
-  - [GetSign()](#M-XduUIA-XduApp-GetSign-Newtonsoft-Json-Linq-JObject- 'XduUIA.XduApp.GetSign(Newtonsoft.Json.Linq.JObject)')
+  - [GetSign(param)](#M-XduUIA-XduApp-GetSign-Newtonsoft-Json-Linq-JObject- 'XduUIA.XduApp.GetSign(Newtonsoft.Json.Linq.JObject)')
   - [GetTimestamp()](#M-XduUIA-XduApp-GetTimestamp 'XduUIA.XduApp.GetTimestamp')
   - [GetUuid()](#M-XduUIA-XduApp-GetUuid 'XduUIA.XduApp.GetUuid')
   - [JsonToQuery(param)](#M-XduUIA-XduApp-JsonToQuery-Newtonsoft-Json-Linq-JObject- 'XduUIA.XduApp.JsonToQuery(Newtonsoft.Json.Linq.JObject)')
@@ -216,7 +216,7 @@ XduUIA
 
 ##### Summary
 
-获取 i 西电所有请求所需的令牌。
+获取 i 西电所有请求所需的 Uuid。
 
 <a name='M-XduUIA-XduApp-BuildQuery-Newtonsoft-Json-Linq-JObject,System-Boolean,System-Boolean-'></a>
 ### BuildQuery(param,specificSchool,acceptSecure) `method`
@@ -238,19 +238,21 @@ XduUIA
 | acceptSecure | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | 是否对请求参数中 param 对象进行加密。 |
 
 <a name='M-XduUIA-XduApp-GetSign-Newtonsoft-Json-Linq-JObject-'></a>
-### GetSign() `method`
+### GetSign(param) `method`
 
 ##### Summary
 
-生成在 i 西电所有请求所需的令牌。
+生成在 i 西电所有请求所需的签名。
 
 ##### Returns
 
-
+表示签名的字符串。
 
 ##### Parameters
 
-This method has no parameters.
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| param | [Newtonsoft.Json.Linq.JObject](#T-Newtonsoft-Json-Linq-JObject 'Newtonsoft.Json.Linq.JObject') | 要签名的 param 对象。 |
 
 <a name='M-XduUIA-XduApp-GetTimestamp'></a>
 ### GetTimestamp() `method`
@@ -272,7 +274,7 @@ This method has no parameters.
 
 ##### Summary
 
-生成用于登录的随机 Uuid。
+生成用于 i 西电的随机 Uuid。
 
 ##### Returns
 
@@ -333,7 +335,7 @@ This method has no parameters.
 
 ##### Returns
 
-
+MD5 字符串。
 
 ##### Parameters
 
